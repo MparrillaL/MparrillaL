@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hola, soy Manuel Parrilla 👋
+# Hola, soy Manuel Parrilla 
 
 **Desarrollador web junior en formación (DAW) · Técnico en Sistemas y Redes**
 
-📍 Sevilla · 🌍 Disponible en remoto · 🎓 Buscando prácticas FP Dual
+ Sevilla ·  Disponible en remoto ·  Buscando prácticas FP Dual
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manuelparrillalahoz@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-parrilla-lahoz-946821318/)
@@ -21,10 +21,10 @@
 
 Vengo del mundo de los **sistemas y las redes** y ahora estoy dando el salto al **desarrollo web** con el Ciclo Superior de DAW. Esa base me permite entender una aplicación de principio a fin: desde el código hasta el servidor donde se ejecuta.
 
-- 🔭 Ahora mismo: desarrollando proyectos personales que publicaré aquí muy pronto
-- 🌱 Aprendiendo: desarrollo web full stack, bases de datos y frameworks
-- 🎯 Objetivo: prácticas de FP Dual y mi primer empleo como desarrollador junior
-- 🗣️ Idiomas: Español (nativo) · Inglés (C1, Aptis)
+-  Ahora mismo: desarrollando proyectos personales que publicaré aquí muy pronto
+-  Aprendiendo: desarrollo web full stack, bases de datos y frameworks
+-  Objetivo: prácticas de FP Dual y mi primer empleo como desarrollador junior
+-  Idiomas: Español (nativo) · Inglés (C1, Aptis)
 
 ### Tecnologías
 
@@ -60,10 +60,10 @@ Vengo del mundo de los **sistemas y las redes** y ahora estoy dando el salto al 
 
 I come from a **systems and networking** background and I'm now moving into **web development** through a Higher Vocational Degree in Web Application Development (DAW). That background helps me understand an application end to end: from the code to the server it runs on.
 
-- 🔭 Currently: building personal projects, coming to this profile soon
-- 🌱 Learning: full stack web development, databases and frameworks
-- 🎯 Goal: an FP Dual internship and my first junior developer role
-- 🗣️ Languages: Spanish (native) · English (C1, Aptis)
+-  Currently: building personal projects, coming to this profile soon
+-  Learning: full stack web development, databases and frameworks
+-  Goal: an FP Dual internship and my first junior developer role
+-  Languages: Spanish (native) · English (C1, Aptis)
 
 ### Tech
 
