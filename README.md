@@ -91,7 +91,6 @@ I come from a **systems and networking** background and I'm now moving into **we
 
 ![Racha](https://streak-stats.demolab.com/?user=MParrillaL&theme=tokyonight&hide_border=true)
 
-![Actividad](https://github-readme-activity-graph.vercel.app/graph?username=MParrillaL&theme=tokyo-night&hide_border=true)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MParrillaL/MParrillaL/output/github-snake-dark.svg" />
